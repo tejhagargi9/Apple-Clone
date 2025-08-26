@@ -10,7 +10,7 @@ const Features = () => {
   const videoRef = useRef();
 
   useGSAP(() => {
-    gsap.to("#explore-video", {
+    gsap.to("#explore-video", { 
       scrollTrigger: {
         trigger: "#explore-video",
         toggleActions: "play pause reverse restart",
